@@ -10,6 +10,7 @@ B.1.1 Normal Case
 B.1.2 Runtime error
 B.1.2.1 Seg Fault
 B.1.2.2 Infinite Loop
+B.1.2.3 Memory Comsumption
 
 B.1.3 Compile Error
 
